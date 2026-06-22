@@ -5,7 +5,7 @@
   "main": "index.js",
   "types": "module",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "start": "nodemon --env-file=.env server2.js"
   },
   "repository": {
     "type": "git",
@@ -18,5 +18,8 @@
   "bugs": {
     "url": "https://github.com/MinKhantMaw/30days-nodejs/issues"
   },
-  "homepage": "https://github.com/MinKhantMaw/30days-nodejs#readme"
+  "homepage": "https://github.com/MinKhantMaw/30days-nodejs#readme",
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
 }
